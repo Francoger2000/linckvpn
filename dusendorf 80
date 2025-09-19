@@ -1,0 +1,14 @@
+client
+dev tun
+proto udp
+remote de1.ipcover.net	 80
+resolv-retry infinite
+nobind
+persist-key
+persist-tun
+auth-user-pass
+remote-cert-tls server
+cipher AES-256-CBC
+auth SHA256
+comp-lzo
+verb 3
